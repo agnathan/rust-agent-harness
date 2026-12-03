@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796260571125,
+  "lastUpdate": 1796265302869,
   "repoUrl": "https://github.com/agnathan/rust-agent-harness",
   "entries": {
     "Harness criterion": [
@@ -76546,6 +76546,950 @@ window.BENCHMARK_DATA = {
           {
             "name": "9.9/validate_repair",
             "value": 126.42366961287445,
+            "unit": "ns"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "agnathan@gmail.com",
+            "name": "Daniel Holmlund",
+            "username": "agnathan"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "50d4b35ec2dd4b214ef863cf7d379cac34ac0ba5",
+          "message": "Merge pull request #25 from agnathan/cursor/deepen-ch0-5-7-8-f4b4\n\nDeepen chapters 0, 5, 7, and 8 into the book's length band.",
+          "timestamp": "2026-12-02T18:00:32-08:00",
+          "tree_id": "acd4ded625f59e184d3687787116a3713e7f12c5",
+          "url": "https://github.com/agnathan/rust-agent-harness/commit/50d4b35ec2dd4b214ef863cf7d379cac34ac0ba5"
+        },
+        "date": 1796265300705,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "1.1/serde_50_message_request",
+            "value": 6196.864653175418,
+            "unit": "ns"
+          },
+          {
+            "name": "1.2/mock_100_concurrent",
+            "value": 93393.54378720238,
+            "unit": "ns"
+          },
+          {
+            "name": "1.2/mock_turn_overhead",
+            "value": 202.2105600292826,
+            "unit": "ns"
+          },
+          {
+            "name": "1.3/build_request_and_parse_response",
+            "value": 1835.3464642262895,
+            "unit": "ns"
+          },
+          {
+            "name": "1.4/parse_response_edges",
+            "value": 665.3650621657562,
+            "unit": "ns"
+          },
+          {
+            "name": "10/scripted_turn",
+            "value": 10.332378014018479,
+            "unit": "ns"
+          },
+          {
+            "name": "10/turn_transition",
+            "value": 0.5179777606757294,
+            "unit": "ns"
+          },
+          {
+            "name": "11/skip_decision",
+            "value": 173.17943465608465,
+            "unit": "ns"
+          },
+          {
+            "name": "12/api_request_hook",
+            "value": 1.6715890221505711,
+            "unit": "ns"
+          },
+          {
+            "name": "12/empty_pre_post",
+            "value": 8.16603354886249,
+            "unit": "ns"
+          },
+          {
+            "name": "12/memory_enqueue",
+            "value": 36.91355203808099,
+            "unit": "ns"
+          },
+          {
+            "name": "13/checkpoint_1000",
+            "value": 72825.10450901804,
+            "unit": "ns"
+          },
+          {
+            "name": "13/rewind_1000",
+            "value": 66309.81770158155,
+            "unit": "ns"
+          },
+          {
+            "name": "13/warm_accept",
+            "value": 18093.095444444443,
+            "unit": "ns"
+          },
+          {
+            "name": "14/empty_budget",
+            "value": 0.6458560005468907,
+            "unit": "ns"
+          },
+          {
+            "name": "14/repetition_guard",
+            "value": 1723.813563985621,
+            "unit": "ns"
+          },
+          {
+            "name": "15/open_breaker",
+            "value": 19.014584172272084,
+            "unit": "ns"
+          },
+          {
+            "name": "15/permit_release",
+            "value": 69.01098666554078,
+            "unit": "ns"
+          },
+          {
+            "name": "16/fake_search",
+            "value": 3804.091087708268,
+            "unit": "ns"
+          },
+          {
+            "name": "16/ssrf_block",
+            "value": 217.34591149548072,
+            "unit": "ns"
+          },
+          {
+            "name": "17/patch_apply",
+            "value": 994402.9261904762,
+            "unit": "ns"
+          },
+          {
+            "name": "17/todo_merge",
+            "value": 73.79175890760646,
+            "unit": "ns"
+          },
+          {
+            "name": "18/choose_route",
+            "value": 3.1568638251383243,
+            "unit": "ns"
+          },
+          {
+            "name": "18/rotate_key",
+            "value": 4.0816270565495305,
+            "unit": "ns"
+          },
+          {
+            "name": "19/buffer_join",
+            "value": 392.048326119411,
+            "unit": "ns"
+          },
+          {
+            "name": "19/fold_deltas",
+            "value": 1477.7368240861265,
+            "unit": "ns"
+          },
+          {
+            "name": "2/chat_turn_overhead",
+            "value": 394.064188643307,
+            "unit": "ns"
+          },
+          {
+            "name": "2/inbox_submit",
+            "value": 25.638788043445807,
+            "unit": "ns"
+          },
+          {
+            "name": "20/wal_append",
+            "value": 230662.992578125,
+            "unit": "ns"
+          },
+          {
+            "name": "21/memory_enqueue",
+            "value": 31.64536302614952,
+            "unit": "ns"
+          },
+          {
+            "name": "22/discover_10k",
+            "value": 24651.959956709958,
+            "unit": "ns"
+          },
+          {
+            "name": "23/apply_offered",
+            "value": 74.14969148562334,
+            "unit": "ns"
+          },
+          {
+            "name": "23/predict_offline",
+            "value": 144426.34372637945,
+            "unit": "ns"
+          },
+          {
+            "name": "24/load_render_500",
+            "value": 1877678.8250000002,
+            "unit": "ns"
+          },
+          {
+            "name": "25/enqueue_unsolicited",
+            "value": 16.479011240388402,
+            "unit": "ns"
+          },
+          {
+            "name": "25/scan_one_skill",
+            "value": 257.7970828585651,
+            "unit": "ns"
+          },
+          {
+            "name": "26/cancel_review",
+            "value": 795343.3557971015,
+            "unit": "ns"
+          },
+          {
+            "name": "26/spawn_reviewer",
+            "value": 77.55584959868662,
+            "unit": "ns"
+          },
+          {
+            "name": "27/enqueue_curation",
+            "value": 25.484858438016406,
+            "unit": "ns"
+          },
+          {
+            "name": "28/arc_pass",
+            "value": 10.347324602022425,
+            "unit": "ns"
+          },
+          {
+            "name": "28/copy_transcript",
+            "value": 6406.947508818343,
+            "unit": "ns"
+          },
+          {
+            "name": "29/enqueue_reflection",
+            "value": 19.545631364876165,
+            "unit": "ns"
+          },
+          {
+            "name": "29/schedule_eight",
+            "value": 132500.46355311357,
+            "unit": "ns"
+          },
+          {
+            "name": "3.1/registry_lookup",
+            "value": 13.823984307450495,
+            "unit": "ns"
+          },
+          {
+            "name": "3.2/available_tools_50",
+            "value": 18753.498169205857,
+            "unit": "ns"
+          },
+          {
+            "name": "3.3/dispatch_8_reads_concurrent",
+            "value": 2132378.519607843,
+            "unit": "ns"
+          },
+          {
+            "name": "3.3/dispatch_8_reads_sequential",
+            "value": 16684894.666666668,
+            "unit": "ns"
+          },
+          {
+            "name": "30/filter_100",
+            "value": 3643.8358393529234,
+            "unit": "ns"
+          },
+          {
+            "name": "31/schedule_100",
+            "value": 6151.261652542373,
+            "unit": "ns"
+          },
+          {
+            "name": "32/judge_one_permit",
+            "value": 192.16399606878912,
+            "unit": "ns"
+          },
+          {
+            "name": "33/nested_eight",
+            "value": 140143.2575445816,
+            "unit": "ns"
+          },
+          {
+            "name": "34/share_snapshot",
+            "value": 14.877336113397556,
+            "unit": "ns"
+          },
+          {
+            "name": "35/inbox_submit",
+            "value": 200.33790479681252,
+            "unit": "ns"
+          },
+          {
+            "name": "36/restart_bookkeeping",
+            "value": 28.51116312520636,
+            "unit": "ns"
+          },
+          {
+            "name": "37/pick_least",
+            "value": 2.3941670878430603,
+            "unit": "ns"
+          },
+          {
+            "name": "38/resolve_profile",
+            "value": 51.990523848483136,
+            "unit": "ns"
+          },
+          {
+            "name": "39/enqueue_platform",
+            "value": 77.68227414080815,
+            "unit": "ns"
+          },
+          {
+            "name": "4.1/stdio_echo_round_trip",
+            "value": 120792.8488228005,
+            "unit": "ns"
+          },
+          {
+            "name": "4.2/http_echo_round_trip",
+            "value": 303449.4128295947,
+            "unit": "ns"
+          },
+          {
+            "name": "4.3/mcp_50_concurrent",
+            "value": 2735360.1198979593,
+            "unit": "ns"
+          },
+          {
+            "name": "4.3/mcp_50_sequential",
+            "value": 5408722.151360543,
+            "unit": "ns"
+          },
+          {
+            "name": "4.4/mcp_list_cold",
+            "value": 122026.29795127353,
+            "unit": "ns"
+          },
+          {
+            "name": "4.4/mcp_list_hit",
+            "value": 166.86418289702033,
+            "unit": "ns"
+          },
+          {
+            "name": "40/fake_navigate",
+            "value": 1220.6815846048976,
+            "unit": "ns"
+          },
+          {
+            "name": "41/sniff_png",
+            "value": 7.6851983476852315,
+            "unit": "ns"
+          },
+          {
+            "name": "42/route_session",
+            "value": 10.704735846141395,
+            "unit": "ns"
+          },
+          {
+            "name": "43/scan_thousand",
+            "value": 1068.4910702017823,
+            "unit": "ns"
+          },
+          {
+            "name": "44/translate_update",
+            "value": 67.58373375202464,
+            "unit": "ns"
+          },
+          {
+            "name": "45/claim_with_waiters",
+            "value": 2663.7778022594343,
+            "unit": "ns"
+          },
+          {
+            "name": "46/claim_transaction",
+            "value": 567810.6075268817,
+            "unit": "ns"
+          },
+          {
+            "name": "47/publish_to_agents",
+            "value": 37656.94088827839,
+            "unit": "ns"
+          },
+          {
+            "name": "48/index_swap",
+            "value": 200.66812935179044,
+            "unit": "ns"
+          },
+          {
+            "name": "48/skill_propose",
+            "value": 49.703126068922586,
+            "unit": "ns"
+          },
+          {
+            "name": "49/cancel_inflight",
+            "value": 25344.117569786533,
+            "unit": "ns"
+          },
+          {
+            "name": "5/echo_through_gate",
+            "value": 76.73512750638996,
+            "unit": "ns"
+          },
+          {
+            "name": "5/eight_concurrent_sleeps",
+            "value": 2101096.1729166666,
+            "unit": "ns"
+          },
+          {
+            "name": "50/event_without_span",
+            "value": 8.15815826740428,
+            "unit": "ns"
+          },
+          {
+            "name": "50/span_per_event",
+            "value": 171.5602147480243,
+            "unit": "ns"
+          },
+          {
+            "name": "51/dynamic_tokens",
+            "value": 110.6585079719039,
+            "unit": "ns"
+          },
+          {
+            "name": "51/load_100",
+            "value": 80425.64525386313,
+            "unit": "ns"
+          },
+          {
+            "name": "52/append_event",
+            "value": 45.02780000102784,
+            "unit": "ns"
+          },
+          {
+            "name": "52/saved_set",
+            "value": 21205309.277777776,
+            "unit": "ns"
+          },
+          {
+            "name": "53/close_once",
+            "value": 287535.6855022831,
+            "unit": "ns"
+          },
+          {
+            "name": "6.1/schema_tokens_1000",
+            "value": 821163.7496296297,
+            "unit": "ns"
+          },
+          {
+            "name": "6.1/schema_tokens_10000",
+            "value": 17484044.375,
+            "unit": "ns"
+          },
+          {
+            "name": "6.2/index_build_10000",
+            "value": 12270957.07142857,
+            "unit": "ns"
+          },
+          {
+            "name": "6.2/index_search_10000",
+            "value": 140631.65665374676,
+            "unit": "ns"
+          },
+          {
+            "name": "6.3/full_schema_tokens_10000",
+            "value": 15700303.666666666,
+            "unit": "ns"
+          },
+          {
+            "name": "6.3/lazy_visible_prompt_10000",
+            "value": 12330.958022176965,
+            "unit": "ns"
+          },
+          {
+            "name": "6.4/routed_search_10000",
+            "value": 14002.977088897367,
+            "unit": "ns"
+          },
+          {
+            "name": "6.4/shrink_schemas_10000",
+            "value": 28580129.375,
+            "unit": "ns"
+          },
+          {
+            "name": "6.5/agent_filter_10000",
+            "value": 63148.47849728126,
+            "unit": "ns"
+          },
+          {
+            "name": "6.5/cache_cold_10000",
+            "value": 9378617,
+            "unit": "ns"
+          },
+          {
+            "name": "6.5/cache_hit_10000",
+            "value": 16.617514119007268,
+            "unit": "ns"
+          },
+          {
+            "name": "7/catalog_arc_swap",
+            "value": 1443.6979443965968,
+            "unit": "ns"
+          },
+          {
+            "name": "7/catalog_reload_10k",
+            "value": 16703406.8,
+            "unit": "ns"
+          },
+          {
+            "name": "7/catalog_search_10k",
+            "value": 133418.8141025641,
+            "unit": "ns"
+          },
+          {
+            "name": "8/dynamic_rename_task",
+            "value": 3703990.9699999997,
+            "unit": "ns"
+          },
+          {
+            "name": "8/every_tool_rename_task",
+            "value": 5299686.876984127,
+            "unit": "ns"
+          },
+          {
+            "name": "9.1/gate_check",
+            "value": 2.1642970793296143,
+            "unit": "ns"
+          },
+          {
+            "name": "9.1/live_tool_body",
+            "value": 1243.4419697124035,
+            "unit": "ns"
+          },
+          {
+            "name": "9.1/loop_8_reads",
+            "value": 2123390.397376543,
+            "unit": "ns"
+          },
+          {
+            "name": "9.1/loop_iteration",
+            "value": 220.12601424760226,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/budget_notice",
+            "value": 45.97047454481124,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/cancel_select",
+            "value": 142.80397186488833,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/canonical_args",
+            "value": 591.7705536042747,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/gate_check",
+            "value": 10.81987265428509,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/live_tool_body",
+            "value": 1250.6143608214707,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/loop_8_reads",
+            "value": 2146467.93557423,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/loop_iteration",
+            "value": 485.02274725618054,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/outcome_label",
+            "value": 5.524259980350921,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/stall_observe",
+            "value": 67.02250321703988,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/steer_append",
+            "value": 50.480640403062,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/stress_repair",
+            "value": 37625.923609616075,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/truncate_output",
+            "value": 2907.970126729032,
+            "unit": "ns"
+          },
+          {
+            "name": "9.10/validate_repair",
+            "value": 116.80356179145792,
+            "unit": "ns"
+          },
+          {
+            "name": "9.2/cancel_select",
+            "value": 145.95965718659878,
+            "unit": "ns"
+          },
+          {
+            "name": "9.2/gate_check",
+            "value": 10.80554275144982,
+            "unit": "ns"
+          },
+          {
+            "name": "9.2/live_tool_body",
+            "value": 1205.7033246249325,
+            "unit": "ns"
+          },
+          {
+            "name": "9.2/loop_8_reads",
+            "value": 2139828.484567901,
+            "unit": "ns"
+          },
+          {
+            "name": "9.2/loop_iteration",
+            "value": 405.92505936113974,
+            "unit": "ns"
+          },
+          {
+            "name": "9.3/cancel_select",
+            "value": 142.73139663266724,
+            "unit": "ns"
+          },
+          {
+            "name": "9.3/gate_check",
+            "value": 10.81271508739666,
+            "unit": "ns"
+          },
+          {
+            "name": "9.3/live_tool_body",
+            "value": 1259.8530634524552,
+            "unit": "ns"
+          },
+          {
+            "name": "9.3/loop_8_reads",
+            "value": 2145898.8382352944,
+            "unit": "ns"
+          },
+          {
+            "name": "9.3/loop_iteration",
+            "value": 418.2201637024994,
+            "unit": "ns"
+          },
+          {
+            "name": "9.3/validate_repair",
+            "value": 118.15434596107214,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/cancel_select",
+            "value": 143.4112959665789,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/gate_check",
+            "value": 10.81390343846607,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/live_tool_body",
+            "value": 1267.7089214480002,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/loop_8_reads",
+            "value": 2145425.0801470587,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/loop_iteration",
+            "value": 415.1156805249374,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/stall_observe",
+            "value": 69.73288822884396,
+            "unit": "ns"
+          },
+          {
+            "name": "9.4/validate_repair",
+            "value": 117.25847167711764,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/budget_notice",
+            "value": 43.25536689695862,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/cancel_select",
+            "value": 142.50415879730076,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/gate_check",
+            "value": 10.809420076094085,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/live_tool_body",
+            "value": 1279.9680756544676,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/loop_8_reads",
+            "value": 2146419.464705882,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/loop_iteration",
+            "value": 446.5146979821397,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/stall_observe",
+            "value": 68.64834949859647,
+            "unit": "ns"
+          },
+          {
+            "name": "9.5/validate_repair",
+            "value": 119.01309515608392,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/budget_notice",
+            "value": 46.003373586886,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/cancel_select",
+            "value": 142.252105765671,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/gate_check",
+            "value": 10.81279300500195,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/live_tool_body",
+            "value": 1237.1356934812761,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/loop_8_reads",
+            "value": 2128481.9647058826,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/loop_iteration",
+            "value": 449.14463838692416,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/stall_observe",
+            "value": 70.20689174716614,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/truncate_output",
+            "value": 2845.99828226763,
+            "unit": "ns"
+          },
+          {
+            "name": "9.6/validate_repair",
+            "value": 128.1708034579819,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/budget_notice",
+            "value": 45.671089360933024,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/cancel_select",
+            "value": 142.44249746016993,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/gate_check",
+            "value": 10.81229636563041,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/live_tool_body",
+            "value": 1185.1928282275123,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/loop_8_reads",
+            "value": 2145560.063271605,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/loop_iteration",
+            "value": 444.6169868401047,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/stall_observe",
+            "value": 67.7349634470438,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/steer_append",
+            "value": 53.81305918292905,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/truncate_output",
+            "value": 2848.9514908244037,
+            "unit": "ns"
+          },
+          {
+            "name": "9.7/validate_repair",
+            "value": 120.37122047669803,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/budget_notice",
+            "value": 45.462764525489845,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/cancel_select",
+            "value": 143.38530098826647,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/canonical_args",
+            "value": 607.8524442962716,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/gate_check",
+            "value": 10.817473067522242,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/live_tool_body",
+            "value": 1240.3786370249136,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/loop_8_reads",
+            "value": 2160169.791666667,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/loop_iteration",
+            "value": 475.97540766915324,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/stall_observe",
+            "value": 69.11086437379004,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/steer_append",
+            "value": 51.0965970707733,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/truncate_output",
+            "value": 2869.557802414805,
+            "unit": "ns"
+          },
+          {
+            "name": "9.8/validate_repair",
+            "value": 116.90737150367264,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/budget_notice",
+            "value": 44.3198793008617,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/cancel_select",
+            "value": 142.51983132669358,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/canonical_args",
+            "value": 577.9259926349681,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/gate_check",
+            "value": 10.81067590703211,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/live_tool_body",
+            "value": 1282.4115145653832,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/loop_8_reads",
+            "value": 2145473.009243698,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/loop_iteration",
+            "value": 481.3978350028308,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/outcome_label",
+            "value": 5.523026738010996,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/stall_observe",
+            "value": 67.10292271715866,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/steer_append",
+            "value": 51.28434180799479,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/truncate_output",
+            "value": 2820.501581787128,
+            "unit": "ns"
+          },
+          {
+            "name": "9.9/validate_repair",
+            "value": 116.83547212000369,
             "unit": "ns"
           }
         ]
